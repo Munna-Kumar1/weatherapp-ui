@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Weather Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+
+    <!-- Search Bar -->
+    <div class="search-box">
+      <input type="text" id="cityInput" placeholder="Enter city (e.g. Noida)">
+      <input type="number" id="daysInput" placeholder="Forecast days" min="1" max="7">
+      <button onclick="getWeather()">Search</button>
+    </div>
+
+    <!-- Main Weather Card -->
+    <div id="weatherCard" class="weather-card">
+      <!-- Filled dynamically -->
+    </div>
+
+    <!-- Forecast Section -->
+    <h2 style="margin-top:20px;">Forecast</h2>
+    <div id="forecastContainer" class="forecast-container">
+      <!-- Filled dynamically -->
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
